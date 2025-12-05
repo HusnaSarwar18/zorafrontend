@@ -1,0 +1,625 @@
+.start-working-page {
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+/* Hero / header */
+.start-working-header {
+  padding: 6rem 2rem 8rem;
+  background: #000000;
+  color: #ffffff;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.start-working-header::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, 
+    rgba(147, 51, 234, 0.4) 0%,
+    rgba(255, 255, 255, 0.6) 35%,
+    rgba(59, 130, 246, 0.4) 70%,
+    transparent 100%);
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.start-working-header::after {
+  display: none;
+}
+
+.header-content {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+/* If you’re using the new hero shell from JSX */
+.start-hero-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  align-items: center;
+}
+
+/* Pill at top of hero */
+.start-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(191, 219, 254, 0.7);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e0f2fe;
+}
+
+.pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f97316, #facc15);
+  box-shadow: 0 0 10px rgba(251, 191, 36, 0.8);
+}
+
+.pill-label {
+  font-weight: 600;
+}
+
+.pill-divider {
+  width: 1px;
+  height: 16px;
+  background: rgba(148, 163, 255, 0.7);
+}
+
+.pill-meta {
+  opacity: 0.8;
+}
+
+/* Hero main text */
+.start-hero-main {
+  max-width: 720px;
+}
+
+.hero-headline {
+  font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  font-weight: 750;
+  margin-bottom: 1rem;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+}
+
+.hero-subtitle {
+  font-size: 1.08rem;
+  opacity: 0.95;
+  max-width: 640px;
+  margin: 0.4rem auto 0;
+}
+
+/* Hero actions */
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 2rem;
+}
+
+.hero-secondary-text {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* CTA buttons */
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #ffffff 0%, #e5ecff 45%, #fdf2ff 100%);
+  border: none;
+  color: #1f2937;
+  padding: 0.9rem 2.4rem;
+  border-radius: 999px;
+  font-size: 0.98rem;
+  font-weight: 650;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.9);
+  transition:
+    transform 0.16s ease,
+    box-shadow 0.2s ease,
+    filter 0.16s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+  box-shadow:
+    0 24px 52px rgba(15, 23, 42, 0.65),
+    0 0 0 1px rgba(255, 255, 255, 1);
+}
+
+.cta-button:active {
+  transform: translateY(0);
+  box-shadow:
+    0 16px 36px rgba(15, 23, 42, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.96);
+}
+
+/* Layout wrappers */
+.content-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.start-working-main {
+  padding-bottom: 4rem;
+}
+
+/* Subhead section */
+.subhead-section {
+  padding: 3.5rem 0;
+  background: transparent;
+}
+
+.subhead-text {
+  font-size: 1.08rem;
+  line-height: 1.95;
+  color: #333b4f;
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Generic section spacing */
+.role-archetypes-section,
+.workstreams-section,
+.contributor-experience-section {
+  padding: 4rem 0;
+}
+
+.role-archetypes-section {
+  background: #ffffff;
+}
+
+.workstreams-section {
+  background: linear-gradient(180deg, #f6f7fb 0%, #f1f3fb 100%);
+}
+
+.contributor-experience-section {
+  background: #ffffff;
+}
+
+/* Section titles & subtitles */
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  text-align: center;
+  color: #111827;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  border-radius: 999px;
+  margin: 0.75rem auto 0;
+  background: linear-gradient(90deg, #4b6bff, #a855ff);
+}
+
+.section-subtitle {
+  font-size: 0.98rem;
+  text-align: center;
+  color: #6b7280;
+  max-width: 640px;
+  margin: 0.4rem auto 0;
+}
+
+/* Role archetypes */
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.9rem;
+  margin-top: 2.4rem;
+}
+
+.role-card {
+  background:
+    radial-gradient(circle at top left, rgba(129, 140, 248, 0.08), transparent 55%),
+    #ffffff;
+  border-radius: 18px;
+  padding: 1.9rem 1.7rem;
+  box-shadow:
+    0 18px 45px rgba(15, 23, 42, 0.16),
+    0 0 0 1px rgba(255, 255, 255, 0.9);
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.2s ease;
+}
+
+.role-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(129, 140, 248, 0.45);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 22px 55px rgba(15, 23, 42, 0.24),
+    0 0 0 1px rgba(255, 255, 255, 0.95);
+}
+
+/* Optional header inside role-card (if using JSX change) */
+.role-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.role-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.4rem;
+  color: #4338ca;
+}
+
+.role-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(239, 246, 255, 0.95);
+  border: 1px solid rgba(191, 219, 254, 0.9);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Role list */
+.role-card ul,
+.role-list {
+  list-style: none;
+  margin-bottom: 0.9rem;
+  padding-left: 0;
+}
+
+.role-card li {
+  padding: 0.5rem 0;
+  padding-left: 1.35rem;
+  position: relative;
+  color: #4b5563;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.role-card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  color: #4f46e5;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.linguistic-cue {
+  font-size: 0.86rem;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 0.6rem;
+}
+
+/* Workstreams */
+.workstreams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.8rem;
+  margin-top: 2.2rem;
+}
+
+.workstream-item {
+  background:
+    radial-gradient(circle at top left, rgba(102, 126, 234, 0.06), transparent 60%),
+    #ffffff;
+  padding: 1.7rem 1.6rem;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 255, 0.5);
+  box-shadow:
+    0 14px 34px rgba(15, 23, 42, 0.16),
+    0 0 0 1px rgba(255, 255, 255, 0.9);
+}
+
+.workstream-item h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+  color: #111827;
+}
+
+.workstream-item p {
+  color: #4b5563;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* Contributor experience */
+.experience-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.9rem;
+  margin-top: 2.3rem;
+}
+
+.step {
+  background:
+    radial-gradient(circle at top left, rgba(129, 140, 248, 0.08), transparent 60%),
+    #ffffff;
+  padding: 1.9rem 1.7rem;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid rgba(148, 163, 255, 0.6);
+  box-shadow:
+    0 16px 40px rgba(15, 23, 42, 0.16),
+    0 0 0 1px rgba(255, 255, 255, 0.9);
+  position: relative;
+  overflow: hidden;
+}
+
+.step-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  margin: 0 auto 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #111827;
+  background: linear-gradient(135deg, #e0e7ff, #c4b5fd);
+  box-shadow: 0 8px 16px rgba(129, 140, 248, 0.6);
+}
+
+.step h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.4rem;
+  color: #4338ca;
+}
+
+.step p {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* Assurances */
+.assurances-section {
+  padding: 4rem 0 4.5rem;
+  background:
+    radial-gradient(circle at top left, rgba(75, 85, 99, 0.8), transparent 60%),
+    radial-gradient(circle at bottom right, rgba(15, 23, 42, 0.9), transparent 60%),
+    #020617;
+  color: #fff;
+  text-align: center;
+}
+
+.assurances-section .section-title {
+  color: #f9fafb;
+}
+
+.assurances-list {
+  display: flex;
+  justify-content: center;
+  gap: 2.4rem;
+  flex-wrap: wrap;
+  margin: 2.2rem auto 2.7rem;
+  max-width: 800px;
+}
+
+.assurances-list p {
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 255, 0.7);
+  background: rgba(15, 23, 42, 0.7);
+}
+
+/* Large CTA */
+.assurances-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.cta-button-large {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #4b6bff 0%, #7b4bff 55%, #34d1ff 100%);
+  color: #f9fafb;
+  padding: 1rem 2.7rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 650;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow:
+    0 22px 52px rgba(15, 23, 42, 0.65),
+    0 0 0 1px rgba(255, 255, 255, 0.9);
+  transition:
+    transform 0.16s ease,
+    box-shadow 0.2s ease,
+    filter 0.16s ease;
+}
+
+.cta-button-large:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 28px 60px rgba(15, 23, 42, 0.75),
+    0 0 0 1px rgba(255, 255, 255, 1);
+}
+
+.cta-button-large:active {
+  transform: translateY(0);
+  box-shadow:
+    0 18px 44px rgba(15, 23, 42, 0.65),
+    0 0 0 1px rgba(255, 255, 255, 0.96);
+}
+
+.assurances-note {
+  font-size: 0.85rem;
+  color: #e5e7eb;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .start-working-header {
+    padding: 5rem 2rem 6rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .content-wrapper {
+    padding: 0 1.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .start-working-header {
+    padding: 4.2rem 1.6rem 3.6rem;
+  }
+
+  .start-working-header::before {
+    width: 400px;
+    height: 400px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.75rem, 4vw, 2rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .subhead-section,
+  .role-archetypes-section,
+  .workstreams-section,
+  .contributor-experience-section,
+  .assurances-section {
+    padding: 4rem 0;
+  }
+
+  .subhead-text {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .roles-grid,
+  .workstreams-grid,
+  .experience-steps {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .assurances-list {
+    gap: 1.2rem;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-button,
+  .cta-button-large {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .start-working-header {
+    padding: 3.5rem 1.4rem 3.2rem;
+  }
+
+  .start-working-header::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .content-wrapper {
+    padding: 0 1.25rem;
+  }
+
+  .hero-headline {
+    font-size: 1.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .subhead-section,
+  .role-archetypes-section,
+  .workstreams-section,
+  .contributor-experience-section,
+  .assurances-section {
+    padding: 3rem 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .role-card,
+  .workstream-item,
+  .step {
+    padding: 1.6rem 1.4rem;
+  }
+
+  .role-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .workstream-item h3 {
+    font-size: 1.1rem;
+  }
+
+  .step h3 {
+    font-size: 1.15rem;
+  }
+}

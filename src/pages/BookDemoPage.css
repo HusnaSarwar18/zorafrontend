@@ -1,0 +1,460 @@
+/* ============= GLOBAL ============= */
+.book-demo-page {
+  min-height: 100vh;
+  background: #000000;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif;
+  color: #ffffff;
+}
+
+/* ============= HERO / HEADER ============= */
+.book-demo-header {
+  position: relative;
+  padding: 6rem 2rem 8rem;
+  background: #000000;
+  color: #ffffff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Gradient blob */
+.book-demo-header::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, 
+    rgba(147, 51, 234, 0.4) 0%,
+    rgba(255, 255, 255, 0.6) 35%,
+    rgba(59, 130, 246, 0.4) 70%,
+    transparent 100%);
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.book-demo-header::after {
+  display: none;
+}
+
+.header-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+/* Small pill/tag above heading (optional, looks nice even with plain text) */
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.25);
+  border: 1px solid rgba(248, 250, 252, 0.3);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.header-badge span {
+  display: inline-flex;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #22c55e;
+  box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.4);
+}
+
+.hero-headline {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif;
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.hero-headline span {
+  background: linear-gradient(135deg, #a855f7 0%, #ffffff 50%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.header-subtitle {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  max-width: 650px;
+  opacity: 0.8;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Optional micro-trust row under subtitle */
+.header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.header-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.35);
+  border: 1px solid rgba(248, 250, 252, 0.16);
+}
+
+.header-meta-item i {
+  font-size: 1.1rem;
+}
+
+/* ============= CONTENT WRAPPER ============= */
+.content-wrapper {
+  max-width: 1000px;
+  margin: -3rem auto 0; /* overlap card on hero for premium feel */
+  padding: 0 1.75rem 4rem;
+}
+
+/* ============= CONTACT SECTION ============= */
+.contact-section {
+  padding: 6rem 0;
+  background: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-form-container {
+  display: grid;
+  grid-template-columns: 2fr 1.1fr;
+  gap: 2.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.75rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ============= FORM ============= */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.form-subtitle {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0.75rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.45rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.8rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.98rem;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.form-group input:hover,
+.form-group textarea:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Helper text under inputs (if you add <small>) */
+.form-group small {
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+/* ============= BUTTON ============= */
+.submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  background: #ffffff;
+  color: #000000;
+  padding: 0.95rem 2.5rem;
+  border-radius: 999px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  margin-top: 0.75rem;
+}
+
+.submit-button span {
+  font-size: 1.15rem;
+  line-height: 0;
+}
+
+.submit-button:hover {
+  opacity: 0.9;
+}
+
+.submit-button:active {
+  opacity: 0.8;
+}
+
+/* ============= CONTACT INFO SIDE CARD ============= */
+.contact-info {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.contact-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.contact-info p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+}
+
+.contact-info strong {
+  color: #ffffff;
+}
+
+/* Info rows with icon */
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+.contact-info-item-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #eef2ff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.contact-info-highlight {
+  margin-top: 0.8rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ============= RESPONSIVE ============= */
+@media (max-width: 992px) {
+  .book-demo-header::before {
+    width: 500px;
+    height: 500px;
+  }
+
+  .contact-form-container {
+    grid-template-columns: 1.4fr 1fr;
+    padding: 2.25rem;
+  }
+
+  .content-wrapper {
+    margin-top: -2.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .book-demo-header {
+    padding: 4.5rem 1.5rem 3.5rem;
+  }
+
+  .book-demo-header::before {
+    width: 400px;
+    height: 400px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.75rem, 4vw, 2.1rem);
+  }
+
+  .header-subtitle {
+    font-size: 1rem;
+  }
+
+  .header-meta {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .content-wrapper {
+    padding: 0 1.25rem 3.5rem;
+    margin-top: -1.75rem;
+  }
+
+  .contact-section {
+    padding: 4rem 0;
+  }
+
+  .contact-form-container {
+    grid-template-columns: 1fr;
+    padding: 1.9rem;
+    gap: 2rem;
+  }
+
+  .form-title {
+    font-size: 1.35rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .contact-info {
+    order: -1; /* info card on top for mobile */
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .book-demo-header {
+    padding: 3.8rem 1.25rem 3rem;
+  }
+
+  .book-demo-header::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-headline {
+    font-size: 1.5rem;
+  }
+
+  .header-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .header-meta {
+    gap: 0.6rem;
+  }
+
+  .header-meta-item {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.85rem;
+  }
+
+  .content-wrapper {
+    padding: 0 1rem 3rem;
+    margin-top: -1.5rem;
+  }
+
+  .contact-section {
+    padding: 3rem 0;
+  }
+
+  .contact-form-container {
+    padding: 1.6rem;
+    border-radius: 18px;
+    gap: 1.5rem;
+  }
+
+  .form-title {
+    font-size: 1.25rem;
+  }
+
+  .form-group label {
+    font-size: 0.9rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 0.75rem 0.85rem;
+    font-size: 0.95rem;
+  }
+
+  .contact-info {
+    padding: 1.75rem 1.5rem;
+  }
+
+  .contact-info h3 {
+    font-size: 1.25rem;
+  }
+}

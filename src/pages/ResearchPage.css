@@ -1,0 +1,379 @@
+.research-page {
+  min-height: 100vh;
+  background: #000000;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', sans-serif;
+}
+
+/* Hero / Header */
+.research-header {
+  padding: 6rem 2rem 8rem;
+  background: #000000;
+  color: #ffffff;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.research-header::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, 
+    rgba(147, 51, 234, 0.4) 0%,
+    rgba(255, 255, 255, 0.6) 35%,
+    rgba(59, 130, 246, 0.4) 70%,
+    transparent 100%);
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.research-header::after {
+  display: none;
+}
+
+.header-content {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+.hero-headline {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  font-size: clamp(2.4rem, 4vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: #ffffff;
+}
+
+.hero-headline span {
+  background: linear-gradient(135deg, #a855f7 0%, #ffffff 50%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Generic content wrapper */
+.content-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Subhead section */
+.subhead-section {
+  padding: 6rem 0;
+  background: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.subhead-text {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  font-weight: 400;
+}
+
+/* Section blocks */
+.focus-areas-section,
+.methods-section,
+.why-it-matters-section,
+.thought-leadership-section {
+  padding: 4rem 0;
+}
+
+.focus-areas-section {
+  background: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.methods-section {
+  background: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.why-it-matters-section {
+  background: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.thought-leadership-section {
+  background: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Section heading */
+.section-title {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.focus-areas-section .section-title,
+.methods-section .section-title,
+.why-it-matters-section .section-title,
+.thought-leadership-section .section-title {
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  border-radius: 999px;
+  margin: 0.75rem auto 0;
+  background: linear-gradient(90deg, #4b6bff, #a855ff);
+}
+
+/* Focus grid */
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.8rem;
+  margin-top: 2.2rem;
+}
+
+.focus-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.8rem 1.6rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.16s ease,
+    background 0.2s ease,
+    border-color 0.16s ease;
+}
+
+.focus-item:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.focus-item h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.focus-item p {
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
+
+/* Methods / Why text blocks */
+.methods-text,
+.why-text {
+  font-size: 1.03rem;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 880px;
+  margin: 1.2rem auto 0;
+  text-align: center;
+}
+
+/* Thought leadership capsules */
+.capsules {
+  display: flex;
+  flex-direction: column;
+  gap: 2.8rem;
+  margin-top: 3rem;
+}
+
+.capsule {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.6rem 2.4rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.capsule h3 {
+  font-size: 1.7rem;
+  margin-bottom: 1.6rem;
+  color: #ffffff;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+/* Capsule content */
+.capsule-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.capsule-content p {
+  font-size: 1.02rem;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .research-header {
+    padding: 5rem 2rem 6rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .research-header {
+    padding: 4.5rem 1.6rem 3.5rem;
+  }
+
+  .research-header::before {
+    width: 500px;
+    height: 500px;
+  }
+
+  .content-wrapper {
+    padding: 0 1.6rem;
+  }
+
+  .capsule {
+    padding: 2.2rem 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .research-header {
+    padding: 4rem 1.5rem 3rem;
+  }
+
+  .research-header::before {
+    width: 400px;
+    height: 400px;
+  }
+
+  .hero-headline {
+    font-size: clamp(1.75rem, 4vw, 2rem);
+  }
+
+  .subhead-section,
+  .focus-areas-section,
+  .methods-section,
+  .why-it-matters-section,
+  .thought-leadership-section {
+    padding: 4rem 0;
+  }
+
+  .subhead-text {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 3vw, 1.8rem);
+  }
+
+  .focus-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .methods-text,
+  .why-text {
+    font-size: 0.98rem;
+  }
+
+  .capsules {
+    gap: 2rem;
+  }
+
+  .capsule {
+    padding: 2rem 1.75rem;
+  }
+
+  .capsule h3 {
+    font-size: 1.35rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .capsule-content p {
+    font-size: 0.98rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .research-header {
+    padding: 3.5rem 1.2rem 3rem;
+  }
+
+  .research-header::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .content-wrapper {
+    padding: 0 1.25rem;
+  }
+
+  .hero-headline {
+    font-size: 1.5rem;
+  }
+
+  .subhead-section,
+  .focus-areas-section,
+  .methods-section,
+  .why-it-matters-section,
+  .thought-leadership-section {
+    padding: 3rem 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .focus-item {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .focus-item h3 {
+    font-size: 1.15rem;
+  }
+
+  .focus-item p {
+    font-size: 0.9rem;
+  }
+
+  .capsules {
+    gap: 1.5rem;
+  }
+
+  .capsule {
+    padding: 1.75rem 1.5rem;
+  }
+
+  .capsule h3 {
+    font-size: 1.25rem;
+  }
+
+  .capsule-content p {
+    font-size: 0.95rem;
+  }
+}
